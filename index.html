@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>FPS Booster Lite — Vyron Inc.</title>
+
+  <!-- FPS Booster Lite Icon -->
+  <link rel="icon" type="image/png" href="fpsboosterlite-logo.png">
+  <link rel="shortcut icon" href="fpsboosterlite-logo.png">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000b05;
+      color: #e8ffe8;
+      display: flex;
+
+      /* Green neon grid */
+      background-image:
+        linear-gradient(rgba(0,255,100,0.08) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0,255,100,0.08) 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+
+    /* SIDEBAR */
+    .x1 {
+      width: 260px;
+      background: #001407;
+      border-right: 1px solid #0f5a2a;
+      padding: 30px 20px;
+      box-sizing: border-box;
+      position: fixed;
+      height: 100vh;
+    }
+
+    .x1 img {
+      width: 120px;
+      margin: 0 auto 20px auto;
+      display: block;
+      filter: drop-shadow(0 0 10px #00ff66);
+    }
+
+    .x1 h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 22px;
+      font-weight: 700;
+      color: #9affc9;
+      text-shadow: 0 0 8px #00ff66;
+    }
+
+    .x1 a {
+      display: block;
+      padding: 12px 10px;
+      margin-bottom: 10px;
+      color: #9affc9;
+      text-decoration: none;
+      font-size: 16px;
+      border-radius: 6px;
+      transition: 0.2s;
+    }
+
+    .x1 a:hover {
+      background: #002d14;
+    }
+
+    /* MAIN CONTENT */
+    .x2 {
+      margin-left: 260px;
+      padding: 40px;
+      width: calc(100% - 260px);
+      box-sizing: border-box;
+    }
+
+    /* HERO SECTION */
+    .x3 {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(to bottom, #00200f, #001408);
+      border-radius: 10px;
+      margin-bottom: 50px;
+      border: 1px solid #00ff66;
+      box-shadow: 0 0 12px #00ff6666;
+    }
+
+    .x3 h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+      color: #c8ffdf;
+      text-shadow: 0 0 10px #00ff66;
+    }
+
+    .x3 p {
+      font-size: 18px;
+      color: #a8ffcc;
+    }
+
+    /* SECTION HEADERS */
+    .x4 {
+      margin-bottom: 60px;
+    }
+
+    .x4 h2 {
+      font-size: 28px;
+      margin-bottom: 15px;
+      color: #9affc9;
+      text-shadow: 0 0 6px #00ff66;
+    }
+
+    /* FEATURES GRID */
+    .x5 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .x6 {
+      background: #001a0d;
+      border: 1px solid #00ff66;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 12px rgba(0,255,100,0.4);
+      font-size: 16px;
+    }
+
+    .x6 span {
+      font-size: 20px;
+      color: #c8ffdf;
+      font-weight: 700;
+      text-shadow: 0 0 6px #00ff66;
+    }
+
+    /* DOWNLOAD BOX */
+    .x7 {
+      background: #00200f;
+      padding: 30px;
+      border: 1px solid #0f5a2a;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .x8 {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #00ff66;
+      color: #000;
+      font-weight: 700;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 18px;
+      box-shadow: 0 0 10px #00ff66;
+      transition: 0.2s;
+    }
+
+    .x8:hover {
+      background: #00d455;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #00200f;
+      border-top: 1px solid #0f5a2a;
+      color: #9affc9;
+      margin-top: 40px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="x1">
+    <img src="fpsboosterlite-logo.png" alt="FPS Booster Lite Logo">
+    <h2>FPS Booster Lite</h2>
+    <a href="#h">Home</a>
+    <a href="#i">Information</a>
+    <a href="#d">Download</a>
+  </div>
+
+  <div class="x2">
+    <section class="x3" id="h">
+      <h1>FPS Booster Lite</h1>
+      <p>Boost your system performance instantly with Vyron’s optimized green‑neon engine.</p>
+    </section>
+
+    <section class="x4" id="i">
+      <h2>About FPS Booster Lite</h2>
+      <p>
+        FPS Booster Lite is engineered for users who want <b>speed, efficiency, and clean performance</b>.
+        Built with a lightweight optimization engine, it boosts FPS, reduces background load, and keeps your
+        system running smooth.
+      </p>
+
+      <p style="margin-top:15px;color:#a8ffcc">
+        <b>Features:</b><br>
+        • Green‑themed Vyron UI<br>
+        • Background process reduction<br>
+        • Live CPU/RAM monitoring<br>
+        • App whitelist system<br>
+        • Lightweight and fast<br>
+      </p>
+
+      <div class="x5">
+        <div class="x6"><span>⚡ Instant Boost</span><br>Reduces background load in one click.</div>
+        <div class="x6"><span>🧠 Smart Whitelist</span><br>Choose which apps stay open.</div>
+        <div class="x6"><span>📊 Live Stats</span><br>Monitor CPU, RAM, and uptime.</div>
+        <div class="x6"><span>🎮 FPS Focused</span><br>Optimized for gaming performance.</div>
+      </div>
+    </section>
+
+    <section class="x4" id="d">
+      <h2>Download</h2>
+      <div class="x7">
+        <p>Download the latest FPS Booster Lite build.</p>
+        <a class="x8" href="https://github.com/vyron-antivirus/fpsboosterlite.github.io/releases/download/Version-0.1/FPS.Booster.Lite.exe" target="_blank">
+          DOWNLOAD FPS BOOSTER LITE (V0.1)
+        </a>
+      </div>
+    </section>
+
+    <footer>© 2026 Vyron Inc. — All Rights Reserved</footer>
+  </div>
+</body>
+</html>
